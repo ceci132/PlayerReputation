@@ -1,0 +1,16 @@
+## Interface: 16001, 120107
+## Title: Player Reputation
+## Notes: Personal player reputation tracker with automatic warnings (party, raid, whispers, target).
+## Author: Tsvetan
+## Version: 1.2.0
+## SavedVariables: PlayerReputationDB
+## SavedVariablesPerCharacter: PlayerReputationCharBackup
+## IconTexture: Interface\Icons\INV_Misc_Note_01
+## AddonCompartmentFunc: PlayerReputation_OnCompartmentClick
+
+Core.lua
+Detect.lua
+UI.lua
+Share.lua
+ShareUI.lua
+Slash.lua
